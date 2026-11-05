@@ -17,8 +17,29 @@ import languageboy2 from '../assets/languageboy2-800.webp';
 import languageboy2lg from '../assets/languageboy2-1280.webp';
 import languageboy3 from '../assets/languageboy3-800.webp';
 import languageboy3lg from '../assets/languageboy3-1280.webp';
+import planto1 from '../assets/planto1-800.webp';
+import planto1lg from '../assets/planto1-1280.webp';
+import planto2 from '../assets/planto2-800.webp';
+import planto2lg from '../assets/planto2-1280.webp';
+import planto3 from '../assets/planto3-800.webp';
+import planto3lg from '../assets/planto3-1280.webp';
 
 const works = [
+  {
+    id: 'planto',
+    title: { en: 'Planto', es: 'Planto' },
+    badge: 'NEW',
+    slides: [
+      { sm: planto1, lg: planto1lg },
+      { sm: planto2, lg: planto2lg },
+      { sm: planto3, lg: planto3lg }
+    ],
+    description: {
+      en: 'Ecommerce for plants with a serverless architecture built with Hono. Product catalog, plant detail pages and an editorial blog, deployed on Vercel.',
+      es: 'Ecommerce de plantas con una arquitectura serverless construida con Hono. Catálogo de productos, páginas de detalle y blog editorial, desplegado en Vercel.'
+    },
+    link: 'https://planto-ten.vercel.app/'
+  },
   {
     id: 'languageboy',
     title: { en: 'LanguageBoy', es: 'LanguageBoy' },
